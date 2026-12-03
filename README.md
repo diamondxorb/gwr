@@ -17,7 +17,7 @@ Este projeto reproduz a análise com **duas fontes de dados**, para comparar dif
 | Granularidade temporal | Snapshot (2014-2015) | Mensal, por ano (arquivos .xlsx/.ods) |
 | Uso no projeto | Baseline "ideal" — dataset já pronto para hedonic pricing | Caso realista de dado público bruto — exige mais engenharia de dados |
 
-Ver `docs/datasets.md` (a criar) para as instruções de download e as decisões de geocodificação tomadas.
+Ver [`docs/datasets.md`](docs/datasets.md) para as instruções de download e as decisões de geocodificação tomadas.
 
 ## Metodologia (papers de referência)
 
